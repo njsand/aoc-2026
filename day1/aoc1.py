@@ -14,12 +14,11 @@ import heapq
 from math import prod
 from collections import defaultdict
 
-counts = defaultdict(int)
 
+counts = defaultdict(int)
 
 for line in sys.stdin:
     counts[int(line)] += 1
-
 
 # Find the the 3 most common numbers.
 largest = [x[0] for x in heapq.nlargest(3, counts.items(), key=lambda x: x[1])]
