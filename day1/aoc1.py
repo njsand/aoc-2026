@@ -1,13 +1,6 @@
 # A solution to https://adventofcode.com/2026/day/1.
-
-# Find the most and least common 3 numbers in a list of numbers.
-
-# TODO:
-# 
-# I think we can use https://docs.python.org/3/library/heapq.html#heapq.nlargest at the end to pick
-# out the largest (and smallest) three items instead of the current, ugly approach.
 #
-# Use default dict?
+# Find the most and least common 3 numbers in a list of numbers.
 
 import sys
 import heapq
