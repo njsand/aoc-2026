@@ -4,20 +4,20 @@
 
 import sys
 import heapq
-from math import prod
-from collections import defaultdict
+import math
+import collections
 
 
-counts = defaultdict(int)
+counts = collections.defaultdict(int)
 
 for line in sys.stdin:
     counts[int(line)] += 1
 
 # Find the the 3 most common numbers.
 largest = [x[0] for x in heapq.nlargest(3, counts.items(), key=lambda x: x[1])]
-print(prod(largest))
+print(math.prod(largest))
 
 # Find the the 3 least common numbers.
 smallest = [x[0] for x in heapq.nsmallest(3, counts.items(), key=lambda x: x[1])]
-print(prod(smallest))
+print(math.prod(smallest))
 
