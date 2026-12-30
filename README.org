@@ -1,0 +1,2 @@
+Contained within this humble repository are solutions to https://adventofcode.com/2026/.
+
