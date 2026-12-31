@@ -2,12 +2,11 @@
 
 import sys
 
+CODES = ["r", "o", "y", "g", "b", "v"]
+DIGITS = dict([pair[::-1] for pair in enumerate(CODES)])
+
 distance = 0
 pos = 0
-
-codes = ["r", "o", "y", "g", "b", "v"]
-
-digits = dict([pair[::-1] for pair in enumerate(codes)])
 
 
 while True:
@@ -16,10 +15,10 @@ while True:
     if not char or char == '\n':
         break
 
-    next_pos = digits[char]
+    next_pos = DIGITS[char]
 
-    jump = (next_pos - pos) % len(codes)
-    jump = jump if jump else len(codes)
+    jump = (next_pos - pos) % len(CODES)
+    jump = jump if jump else len(CODES)
 
     distance += jump
     pos = next_pos
